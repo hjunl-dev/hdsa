@@ -1,0 +1,12 @@
+[package]
+name = "algo"
+description = "Data structures and algorithms implemented by hand, tested against std"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

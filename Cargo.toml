@@ -1,0 +1,15 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90"
+publish = false
+
+[workspace.lints.rust]
+# BOJ 풀이 파일은 `//!` 줄에 문제 번호와 링크
+missing_docs = "warn"
+# PS와 std 활용 연습에는 unsafe 불필요
+unsafe_code = "forbid"
