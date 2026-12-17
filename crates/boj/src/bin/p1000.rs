@@ -5,8 +5,8 @@ use std::io::{self, Write};
 fn solve(input: &str) -> String {
     let mut tokens = input.split_ascii_whitespace();
 
-    let a: i64 = tokens.next().unwrap().parse().unwrap();
-    let b: i64 = tokens.next().unwrap().parse().unwrap();
+    let a = tokens.next().unwrap().parse::<i64>().unwrap();
+    let b = tokens.next().unwrap().parse::<i64>().unwrap();
 
     format!("{}\n", a + b)
 }
