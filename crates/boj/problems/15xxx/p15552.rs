@@ -15,7 +15,7 @@ fn solve<W: Write>(input: &str, output: &mut W) -> io::Result<()> {
     Ok(())
 }
 
-fn main() -> io::Result<()> {
+pub fn main() -> io::Result<()> {
     let input = io::read_to_string(io::stdin())?;
     let mut output = BufWriter::with_capacity(1 << 16, io::stdout().lock());
     solve(&input, &mut output)?;

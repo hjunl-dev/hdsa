@@ -11,7 +11,7 @@ fn solve(input: &str) -> String {
     format!("{}\n", a + b)
 }
 
-fn main() -> io::Result<()> {
+pub fn main() -> io::Result<()> {
     let input = io::read_to_string(io::stdin())?;
     let output = solve(&input);
     io::stdout().write_all(output.as_bytes())
