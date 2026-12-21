@@ -1,10 +1,9 @@
-//! BOJ 1001 A-B — https://www.acmicpc.net/problem/1001
+//! BOJ 2557 Hello World — https://www.acmicpc.net/problem/2557
 
 use std::io::{self, BufWriter, Write};
 
 fn solve<W: Write>(output: &mut W) -> io::Result<()> {
-    writeln!(output, "Hello World!")?;
-    Ok(())
+    writeln!(output, "Hello World!")
 }
 
 pub fn main() -> io::Result<()> {

@@ -4,8 +4,8 @@ use std::io::{self, BufWriter, Write};
 
 fn solve<W: Write>(input: &str, output: &mut W) -> io::Result<()> {
     let mut tokens = input.split_ascii_whitespace();
-    let a = tokens.next().unwrap().parse::<i64>().unwrap();
-    let b = tokens.next().unwrap().parse::<i64>().unwrap();
+    let a = tokens.next().unwrap().parse::<u8>().unwrap();
+    let b = tokens.next().unwrap().parse::<u8>().unwrap();
     writeln!(output, "{}\n", a + b)?;
     Ok(())
 }
