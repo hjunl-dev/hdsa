@@ -3,7 +3,7 @@
 use std::io::{self, BufWriter, Write};
 
 fn solve<W: Write>(input: &str, output: &mut W) -> io::Result<()> {
-    writeln!(output, "{}??!", input)
+    writeln!(output, "{}??!", input.trim())
 }
 
 pub fn main() -> io::Result<()> {
